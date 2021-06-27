@@ -1,4 +1,4 @@
-[![https://github.com/FPGAwars/tools-system/raw/master/wiki/Logos/apio-tool-system-banner.svg]](https://github.com/FPGAwars/tools-system/wiki)
+[![](https://github.com/FPGAwars/tools-system/raw/master/wiki/Logos/apio-tool-system-banner.svg)](https://github.com/FPGAwars/tools-system/wiki)
 
 
 ## Manual Building
