@@ -7,3 +7,5 @@
 # TOOLs-system
 
 ## Developers
+
+* [Building the package](https://github.com/FPGAwars/tools-system/wiki/Building-the-package)  
